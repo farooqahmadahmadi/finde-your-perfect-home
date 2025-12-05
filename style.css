@@ -1,6 +1,6 @@
 /* Custom Styles */
 .hero-section {
-    background-image: url('path/to/your/hero-image.jpg');
+    background-image: url('images/hero-image.jpg');
     /* REPLACE THIS PATH */
     background-size: cover;
     background-position: center;
@@ -69,7 +69,7 @@
 
 /* CSS from the next section goes here */
 .hero-section {
-    background-image: url('path/to/your/hero-image.jpg');
+    background-image: url('images/hero-image.jpg');
     /* Replace with your image */
     background-size: cover;
     background-position: center;
