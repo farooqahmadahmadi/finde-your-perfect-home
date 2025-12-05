@@ -1,0 +1,128 @@
+/* Custom Styles */
+.hero-section {
+    background-image: url('path/to/your/hero-image.jpg');
+    /* REPLACE THIS PATH */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    /* Dark overlay for text readability */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.search-input {
+    /* Removes the default border from the search bar input */
+    border: none !important;
+}
+
+/* The Signature Brand Orange Color */
+.btn-brand-orange {
+    background-color: #ff9900;
+    border-color: #ff9900;
+    color: white;
+}
+
+.btn-brand-orange:hover {
+    background-color: #e68a00;
+    border-color: #e68a00;
+}
+
+/* Styles for horizontal scroll sections (New Available Homes & Explore Cities) */
+.horizontal-scroll-container {
+    overflow-x: auto;
+    /* Hide the scrollbar but allow scrolling on webkit browsers (Chrome, Safari) */
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar for standard browsers */
+.horizontal-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Ensure cards stay side-by-side */
+.scroll-item {
+    display: inline-block;
+    width: 250px;
+    /* Width of the items */
+    margin-right: 15px;
+}
+
+.building-card {
+    width: 200px;
+    /* Slightly narrower cards in the top section */
+}
+
+
+/* CSS from the next section goes here */
+.hero-section {
+    background-image: url('path/to/your/hero-image.jpg');
+    /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 100vh;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    /* Dark overlay */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.search-input {
+    border: none !important;
+}
+
+.btn-brand-orange {
+    background-color: #ff9900;
+    /* Custom orange color from the image */
+    border-color: #ff9900;
+    color: white;
+}
+
+.btn-brand-orange:hover {
+    background-color: #e68a00;
+    border-color: #e68a00;
+}
+
+/* Style for horizontal scroll sections (New Available Homes & Explore Cities) */
+.horizontal-scroll-container {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.scroll-item {
+    display: inline-block;
+    width: 200px;
+    /* Adjust size of items in the scroll area */
+    margin-right: 15px;
+}
+
+/* Styling for the building cards in "New Available Homes" */
+.building-card {
+    width: 250px;
+}
